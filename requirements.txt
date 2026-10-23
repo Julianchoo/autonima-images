@@ -2,3 +2,6 @@ flask
 python-dotenv
 google-generativeai
 pillow
+
+# eMudhra/emSign trust-store security update
+certifi>=2026.10.19
